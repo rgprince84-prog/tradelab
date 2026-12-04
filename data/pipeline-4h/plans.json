@@ -1,0 +1,248 @@
+[
+  {
+    "instrument": "NAS100",
+    "strategy": "ema_pullback",
+    "direction": "short",
+    "timeframe": "4h",
+    "as_of_utc": "2026-12-04 16:00",
+    "last_close": 26817.59,
+    "entry": {
+      "price": 26817.59,
+      "expected_fill": 26816.64,
+      "type": "market"
+    },
+    "stop": {
+      "price": 27817.01,
+      "distance": 1000.37,
+      "distance_pips": 1000.4,
+      "unit": "pts",
+      "distance_atr": 2.63,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 25816.26,
+      "2R": 24815.89,
+      "3R": 23815.51,
+      "custom": 24818.73,
+      "custom_R": 2.0
+    },
+    "position": {
+      "units": 0.13,
+      "lots": null,
+      "unit_label": "USD per index point",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 129.88,
+      "quote_ccy": "USD",
+      "quote_to_account_rate": 0.76992,
+      "notional_quote": 3482.0
+    },
+    "costs": {
+      "spread_pips": 1.5,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.9,
+      "cost_in_R": 0.002,
+      "breakeven_move_pips": 1.9
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 27093.37,
+      "ema50": 27206.56,
+      "ema200": 28244.94,
+      "adx": 13.8,
+      "rsi": 46.4,
+      "atr": 380.31
+    },
+    "warnings": [],
+    "note": "pullback to EMA20 in down-trend, bearish close",
+    "strategy_stats": {
+      "trades": 1341,
+      "win_rate": 0.38180462341536164,
+      "expectancy_R": 0.008748866254608917,
+      "median_R": -1.005102521415335,
+      "avg_win_R": 1.6195774996663475,
+      "avg_loss_R": -0.9861175514858134,
+      "payoff_ratio": 1.6423777238586623,
+      "profit_factor": 1.01435150134576,
+      "total_R": 11.732229647430557,
+      "total_pnl": 1173.2229647430559,
+      "return_pct": 11.73222964743056,
+      "max_drawdown_R": 73.90721993647148,
+      "max_drawdown_pct": 73.90721993647162,
+      "avg_bars_held": 19.408650260999256,
+      "max_consec_losses": 14,
+      "max_consec_wins": 13,
+      "t_stat": 0.24063518395592576,
+      "sharpe_daily": 0.14559649128434538,
+      "trades_per_month": 40.17720472440945,
+      "first_trade": "2024-02-22",
+      "last_trade": "2026-12-04",
+      "this_instrument_trades": 36,
+      "this_instrument_expectancy_R": 0.31685180454601436
+    }
+  },
+  {
+    "instrument": "SPX500",
+    "strategy": "ema_pullback",
+    "direction": "short",
+    "timeframe": "4h",
+    "as_of_utc": "2026-12-04 16:00",
+    "last_close": 7275.62,
+    "entry": {
+      "price": 7275.62,
+      "expected_fill": 7275.12,
+      "type": "market"
+    },
+    "stop": {
+      "price": 7440.48,
+      "distance": 165.36,
+      "distance_pips": 165.4,
+      "unit": "pts",
+      "distance_atr": 2.52,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 7109.76,
+      "2R": 6944.4,
+      "3R": 6779.04,
+      "custom": 6945.91,
+      "custom_R": 1.99
+    },
+    "position": {
+      "units": 0.79,
+      "lots": null,
+      "unit_label": "USD per index point",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 129.88,
+      "quote_ccy": "USD",
+      "quote_to_account_rate": 0.76992,
+      "notional_quote": 5714.0
+    },
+    "costs": {
+      "spread_pips": 0.6,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.0,
+      "cost_in_R": 0.006,
+      "breakeven_move_pips": 1.0
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 7336.0,
+      "ema50": 7360.52,
+      "ema200": 7482.08,
+      "adx": 13.7,
+      "rsi": 44.4,
+      "atr": 65.59
+    },
+    "warnings": [],
+    "note": "pullback to EMA20 in down-trend, bearish close",
+    "strategy_stats": {
+      "trades": 1341,
+      "win_rate": 0.38180462341536164,
+      "expectancy_R": 0.008748866254608917,
+      "median_R": -1.005102521415335,
+      "avg_win_R": 1.6195774996663475,
+      "avg_loss_R": -0.9861175514858134,
+      "payoff_ratio": 1.6423777238586623,
+      "profit_factor": 1.01435150134576,
+      "total_R": 11.732229647430557,
+      "total_pnl": 1173.2229647430559,
+      "return_pct": 11.73222964743056,
+      "max_drawdown_R": 73.90721993647148,
+      "max_drawdown_pct": 73.90721993647162,
+      "avg_bars_held": 19.408650260999256,
+      "max_consec_losses": 14,
+      "max_consec_wins": 13,
+      "t_stat": 0.24063518395592576,
+      "sharpe_daily": 0.14559649128434538,
+      "trades_per_month": 40.17720472440945,
+      "first_trade": "2024-02-22",
+      "last_trade": "2026-12-04",
+      "this_instrument_trades": 42,
+      "this_instrument_expectancy_R": 0.12135740955226451
+    }
+  },
+  {
+    "instrument": "US30",
+    "strategy": "ema_pullback",
+    "direction": "short",
+    "timeframe": "4h",
+    "as_of_utc": "2026-12-04 16:00",
+    "last_close": 50678.62,
+    "entry": {
+      "price": 50678.62,
+      "expected_fill": 50677.17,
+      "type": "market"
+    },
+    "stop": {
+      "price": 51550.29,
+      "distance": 873.12,
+      "distance_pips": 873.1,
+      "unit": "pts",
+      "distance_atr": 2.46,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 49804.05,
+      "2R": 48930.93,
+      "3R": 48057.81,
+      "custom": 48935.28,
+      "custom_R": 2.0
+    },
+    "position": {
+      "units": 0.15,
+      "lots": null,
+      "unit_label": "USD per index point",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 129.88,
+      "quote_ccy": "USD",
+      "quote_to_account_rate": 0.76992,
+      "notional_quote": 7539.0
+    },
+    "costs": {
+      "spread_pips": 2.5,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 2.9,
+      "cost_in_R": 0.003,
+      "breakeven_move_pips": 2.9
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 50823.96,
+      "ema50": 50883.16,
+      "ema200": 51447.26,
+      "adx": 13.5,
+      "rsi": 48.1,
+      "atr": 355.51
+    },
+    "warnings": [],
+    "note": "pullback to EMA20 in down-trend, bearish close",
+    "strategy_stats": {
+      "trades": 1341,
+      "win_rate": 0.38180462341536164,
+      "expectancy_R": 0.008748866254608917,
+      "median_R": -1.005102521415335,
+      "avg_win_R": 1.6195774996663475,
+      "avg_loss_R": -0.9861175514858134,
+      "payoff_ratio": 1.6423777238586623,
+      "profit_factor": 1.01435150134576,
+      "total_R": 11.732229647430557,
+      "total_pnl": 1173.2229647430559,
+      "return_pct": 11.73222964743056,
+      "max_drawdown_R": 73.90721993647148,
+      "max_drawdown_pct": 73.90721993647162,
+      "avg_bars_held": 19.408650260999256,
+      "max_consec_losses": 14,
+      "max_consec_wins": 13,
+      "t_stat": 0.24063518395592576,
+      "sharpe_daily": 0.14559649128434538,
+      "trades_per_month": 40.17720472440945,
+      "first_trade": "2024-02-22",
+      "last_trade": "2026-12-04",
+      "this_instrument_trades": 42,
+      "this_instrument_expectancy_R": 0.0714335125629346
+    }
+  }
+]
