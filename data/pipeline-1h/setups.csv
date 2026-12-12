@@ -1,0 +1,5 @@
+instrument,tf,strategy,direction,signal_bar_utc,fresh,bars_ago,ref_price,stop,target,stop_pips,atr,entry_type,note
+JPN225,1h,donchian_breakout,short,2026-12-11 06:00,True,0,57596.0,58381.0,,785.5,393.0,market,"close below 20-bar low, ADX>20"
+EURGBP,1h,ema_pullback,short,2026-12-11 21:00,False,1,0.83445,0.83543,0.83249,9.8,0.00066,market,"pullback to EMA20 in down-trend, bearish close"
+NAS100,1h,ema_pullback,short,2026-12-11 19:30,False,1,26301.58,26555.45,25793.84,253.9,194.51,market,"pullback to EMA20 in down-trend, bearish close"
+NAS100,1h,ema_pullback,short,2026-12-11 18:30,False,2,26301.58,26595.47,25713.79,293.9,198.54,market,"pullback to EMA20 in down-trend, bearish close"

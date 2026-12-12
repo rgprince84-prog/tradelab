@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "trades": 858,
+    "win_rate": 0.5116550116550117,
+    "expectancy_R": -0.017739524364231065,
+    "median_R": 0.042466010782409816,
+    "avg_win_R": 0.9577859110888821,
+    "avg_loss_R": -1.039829419743507,
+    "payoff_ratio": 0.9210990696196475,
+    "profit_factor": 0.9650656123222559,
+    "total_R": -15.220511904510253,
+    "total_pnl": -1522.0511904510256,
+    "return_pct": -15.220511904510255,
+    "max_drawdown_R": 59.17376368213152,
+    "max_drawdown_pct": 59.17376368213155,
+    "avg_bars_held": 4.066433566433567,
+    "max_consec_losses": 11,
+    "max_consec_wins": 9,
+    "t_stat": -0.45385337630208117,
+    "sharpe_daily": -0.1200155885444765,
+    "trades_per_month": 24.363358208955223,
+    "first_trade": "2024-01-04",
+    "last_trade": "2026-12-11"
+  },
+  "monte_carlo": {
+    "runs": 1000,
+    "shuffle_max_dd_R_p50": 42.938942481538575,
+    "shuffle_max_dd_R_p95": 61.57184074524317,
+    "bootstrap_max_dd_R_p50": 44.42888685953503,
+    "bootstrap_max_dd_R_p95": 84.51975326965513,
+    "bootstrap_total_R_p05": -70.5544805318746,
+    "bootstrap_total_R_p50": -14.614643823353095,
+    "bootstrap_total_R_p95": 39.01025631092617,
+    "prob_total_R_negative": 0.67
+  },
+  "params": {
+    "period": 20,
+    "std": 2.0,
+    "adx_max": 20,
+    "sl_atr_buffer": 0.5,
+    "max_bars": 30
+  }
+}

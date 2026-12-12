@@ -1,0 +1,16 @@
+instrument,tf,last_bar_utc,close,trend,regime,adx,rsi,atr,atr_pct,bb_width_pctile,squeeze,donchian_pos,breakout_20,ema20_dist_atr,pattern,setups,score
+JPN225,4h,2026-12-11 04:00,57596.0,down,ranging,14.4,36.4,916.0,1.59,23.0,False,0.01,down,-2.0,,ema_pullback:short,5.0
+USDCAD,4h,2026-12-11 20:00,1.4382,up,weak_trend,22.4,65.1,0.00382,0.266,99.0,False,0.84,,1.14,hammer,ema_pullback:long,4.0
+EURGBP,4h,2026-12-11 20:00,0.83445,down,ranging,10.5,49.3,0.00116,0.139,2.0,True,0.46,,-0.05,,,2.5
+USDJPY,4h,2026-12-11 20:00,161.37,up,weak_trend,23.9,58.1,0.325,0.201,57.0,False,0.68,,0.48,inside_bar,,2.0
+EURUSD,4h,2026-12-11 20:00,1.0791,down,trending,25.4,40.1,0.00291,0.269,100.0,False,0.23,,-1.07,bullish_engulfing,,1.5
+GER40,4h,2026-12-11 16:00,25271.3,mixed,trending,25.3,36.2,180.3,0.713,42.0,False,0.32,,-1.99,bullish_engulfing,,1.5
+UK100,4h,2026-12-11 16:00,10780.24,mixed,trending,39.7,39.8,60.09,0.557,41.0,False,0.32,,-1.63,inside_bar,,1.5
+EURJPY,4h,2026-12-11 20:00,174.032,down,ranging,17.5,42.0,0.445,0.255,82.0,False,0.25,,-0.85,inside_bar,,1.0
+GBPJPY,4h,2026-12-11 20:00,208.551,down,weak_trend,20.6,41.2,0.54,0.259,82.0,False,0.19,,-0.8,bullish_engulfing,,1.0
+GBPUSD,4h,2026-12-11 20:00,1.29179,down,weak_trend,24.8,35.9,0.00307,0.237,100.0,False,0.12,,-1.48,inside_bar,,1.0
+NAS100,4h,2026-12-11 20:00,26301.58,down,ranging,10.4,44.7,330.84,1.258,22.0,False,0.2,,-0.74,inside_bar,,1.0
+US30,4h,2026-12-11 20:00,48994.68,down,weak_trend,20.2,32.9,391.77,0.8,82.0,False,0.01,,-2.58,shooting_star,,1.0
+AUDUSD,4h,2026-12-11 20:00,0.65261,down,trending,34.1,40.7,0.00233,0.357,100.0,False,0.31,,-0.97,,,0.5
+SPX500,4h,2026-12-11 20:00,7065.27,down,trending,25.0,37.0,63.2,0.895,67.0,False,0.09,,-1.88,,,0.5
+USDCHF,4h,2026-12-11 20:00,0.863,up,trending,26.0,63.6,0.00331,0.384,93.0,False,0.78,,1.21,,,0.5

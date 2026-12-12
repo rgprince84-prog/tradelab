@@ -1,0 +1,84 @@
+[
+  {
+    "instrument": "JPN225",
+    "strategy": "donchian_breakout",
+    "direction": "short",
+    "timeframe": "1h",
+    "as_of_utc": "2026-12-11 06:00",
+    "last_close": 57596.0,
+    "entry": {
+      "price": 57596.0,
+      "expected_fill": 57590.0,
+      "type": "market"
+    },
+    "stop": {
+      "price": 58381.0,
+      "distance": 791.0,
+      "distance_pips": 790.7,
+      "unit": "pts",
+      "distance_atr": 2.01,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 56800.0,
+      "2R": 56009.0,
+      "3R": 55218.0
+    },
+    "position": {
+      "units": 26.37,
+      "lots": null,
+      "unit_label": "JPY per index point",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 20853.3,
+      "quote_ccy": "JPY",
+      "quote_to_account_rate": 0.004795,
+      "notional_quote": 1518902.0
+    },
+    "costs": {
+      "spread_pips": 10.0,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 10.4,
+      "cost_in_R": 0.013,
+      "breakeven_move_pips": 10.4
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 58788.0,
+      "ema50": 59343.0,
+      "ema200": 60354.0,
+      "adx": 25.1,
+      "rsi": 27.8,
+      "atr": 393.0
+    },
+    "warnings": [
+      "RSI 28: entering with momentum already stretched."
+    ],
+    "note": "close below 20-bar low, ADX>20",
+    "strategy_stats": {
+      "trades": 4823,
+      "win_rate": 0.3259382127306656,
+      "expectancy_R": -0.0956089108821353,
+      "median_R": -0.5285831045902811,
+      "avg_win_R": 1.2774550424763655,
+      "avg_loss_R": -0.7595450950345695,
+      "payoff_ratio": 1.6818685958576616,
+      "profit_factor": 0.8132566695442154,
+      "total_R": -461.1217771845386,
+      "total_pnl": -46112.17771845386,
+      "return_pct": -461.1217771845386,
+      "max_drawdown_R": 495.0745629834332,
+      "max_drawdown_pct": 495.0745629834321,
+      "avg_bars_held": 13.731287580344183,
+      "max_consec_losses": 28,
+      "max_consec_wins": 11,
+      "t_stat": -5.344378224882826,
+      "sharpe_daily": -2.2310182275267816,
+      "trades_per_month": 136.69657355679703,
+      "first_trade": "2024-01-02",
+      "last_trade": "2026-12-11",
+      "this_instrument_trades": 163,
+      "this_instrument_expectancy_R": 0.14490368182000135
+    }
+  }
+]
