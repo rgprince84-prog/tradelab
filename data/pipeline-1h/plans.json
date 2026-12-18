@@ -1,0 +1,85 @@
+[
+  {
+    "instrument": "NAS100",
+    "strategy": "donchian_breakout",
+    "direction": "long",
+    "timeframe": "1h",
+    "as_of_utc": "2026-12-18 20:30",
+    "last_close": 27829.19,
+    "entry": {
+      "price": 27829.19,
+      "expected_fill": 27830.14,
+      "type": "market"
+    },
+    "stop": {
+      "price": 27475.29,
+      "distance": 354.85,
+      "distance_pips": 354.8,
+      "unit": "pts",
+      "distance_atr": 2.01,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 28184.98,
+      "2R": 28539.83,
+      "3R": 28894.67
+    },
+    "position": {
+      "units": 0.36,
+      "lots": null,
+      "unit_label": "USD per index point",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 127.7,
+      "quote_ccy": "USD",
+      "quote_to_account_rate": 0.78308,
+      "notional_quote": 10015.0
+    },
+    "costs": {
+      "spread_pips": 1.5,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.9,
+      "cost_in_R": 0.005,
+      "breakeven_move_pips": 1.9
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 27225.08,
+      "ema50": 26824.01,
+      "ema200": 27109.68,
+      "adx": 44.4,
+      "rsi": 77.0,
+      "atr": 176.95
+    },
+    "warnings": [
+      "Long against the EMA50/200 trend on this timeframe.",
+      "RSI 77: entering with momentum already stretched."
+    ],
+    "note": "close above 20-bar high, ADX>20",
+    "strategy_stats": {
+      "trades": 4868,
+      "win_rate": 0.3268282662284306,
+      "expectancy_R": -0.09320132107644019,
+      "median_R": -0.5277326929074311,
+      "avg_win_R": 1.2782482803372373,
+      "avg_loss_R": -0.7590470079391686,
+      "payoff_ratio": 1.6840172834719591,
+      "profit_factor": 0.8175988703093948,
+      "total_R": -453.70403100011083,
+      "total_pnl": -45370.403100011084,
+      "return_pct": -453.70403100011083,
+      "max_drawdown_R": 494.0443315068517,
+      "max_drawdown_pct": 494.04433150685065,
+      "avg_bars_held": 13.717953985209531,
+      "max_consec_losses": 29,
+      "max_consec_wins": 11,
+      "t_stat": -5.2365390991037675,
+      "sharpe_daily": -2.183188143397361,
+      "trades_per_month": 137.07855689176688,
+      "first_trade": "2024-01-02",
+      "last_trade": "2026-12-18",
+      "this_instrument_trades": 159,
+      "this_instrument_expectancy_R": 0.018398508903034454
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+ "run_id": "20261218-233749-pipeline-4h",
+ "kind": "pipeline-4h",
+ "stamp": "2026-12-18T23:37:49Z",
+ "files": [
+  "plans.json",
+  "scan.csv",
+  "setups.csv",
+  "summary.md",
+  "warnings.json",
+  "backtest-donchian_breakout/equity.png",
+  "backtest-donchian_breakout/metrics.json",
+  "backtest-donchian_breakout/r_distribution.png",
+  "backtest-donchian_breakout/report.md",
+  "backtest-ema_pullback/equity.png",
+  "backtest-ema_pullback/metrics.json",
+  "backtest-ema_pullback/r_distribution.png",
+  "backtest-ema_pullback/report.md"
+ ]
+}
