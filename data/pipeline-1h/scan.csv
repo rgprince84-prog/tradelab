@@ -1,0 +1,16 @@
+instrument,tf,last_bar_utc,close,trend,regime,adx,rsi,atr,atr_pct,bb_width_pctile,squeeze,donchian_pos,breakout_20,ema20_dist_atr,pattern,setups,score
+USDCHF,1h,2026-12-25 07:00,0.8611,down,trending,29.7,30.9,0.00116,0.135,68.0,False,0.0,down,-1.41,,"ema_pullback:short, donchian_breakout:short",8.5
+USDJPY,1h,2026-12-25 08:00,161.8,mixed,ranging,13.1,44.9,0.105,0.065,17.0,False,0.26,,-0.65,,bb_mean_reversion:long,3.0
+JPN225,1h,2026-12-25 06:00,60280.0,mixed,ranging,17.5,43.4,220.0,0.365,1.0,True,0.14,,-0.85,inside_bar,,2.5
+NAS100,1h,2026-12-24 16:30,28059.87,up,trending,42.4,71.5,129.15,0.46,50.0,False,0.93,,2.53,bearish_engulfing,,2.5
+SPX500,1h,2026-12-24 17:30,7432.9,mixed,trending,47.7,79.2,23.07,0.31,40.0,False,0.98,,3.32,hammer,,2.5
+UK100,1h,2026-12-24 12:00,10946.32,up,trending,47.7,74.2,22.59,0.206,72.0,False,0.95,,2.83,shooting_star,,2.5
+US30,1h,2026-12-24 17:30,50536.18,mixed,trending,48.1,81.6,137.79,0.273,52.0,False,0.98,,3.7,inside_bar,,2.5
+USDCAD,1h,2026-12-25 23:00,1.4341,down,weak_trend,20.2,47.7,0.0005,0.035,1.0,True,0.42,,-0.06,,,2.5
+AUDUSD,1h,2026-12-25 23:00,0.65257,up,trending,38.2,61.5,0.00013,0.021,1.0,True,1.0,,1.02,,,2.0
+EURUSD,1h,2026-12-25 22:00,1.07043,mixed,trending,27.8,51.5,0.00071,0.067,1.0,True,0.43,,-0.06,,,2.0
+GBPUSD,1h,2026-12-25 22:00,1.27964,mixed,weak_trend,21.0,57.8,0.0012,0.094,4.0,True,0.48,,0.91,,,1.5
+GER40,1h,2026-12-23 16:00,26314.42,up,trending,48.1,71.0,86.89,0.33,72.0,False,0.85,,2.46,,,1.5
+EURJPY,1h,2026-12-25 21:00,172.8,down,trending,36.5,36.4,0.106,0.061,64.0,False,0.1,,-0.8,,,0.5
+EURGBP,1h,2026-12-25 10:00,0.83606,mixed,ranging,17.9,39.2,0.00068,0.081,36.0,False,0.16,,-1.06,,,0.0
+GBPJPY,1h,2026-12-25 22:00,207.216,mixed,weak_trend,21.1,59.1,0.374,0.18,68.0,False,0.76,,0.87,,,0.0

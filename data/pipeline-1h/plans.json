@@ -1,0 +1,246 @@
+[
+  {
+    "instrument": "USDCHF",
+    "strategy": "ema_pullback",
+    "direction": "short",
+    "timeframe": "1h",
+    "as_of_utc": "2026-12-25 07:00",
+    "last_close": 0.8611,
+    "entry": {
+      "price": 0.8611,
+      "expected_fill": 0.86101,
+      "type": "market"
+    },
+    "stop": {
+      "price": 0.86398,
+      "distance": 0.00297,
+      "distance_pips": 29.7,
+      "unit": "pips",
+      "distance_atr": 2.57,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 0.85803,
+      "2R": 0.85506,
+      "3R": 0.85208,
+      "custom": 0.85534,
+      "custom_R": 1.9
+    },
+    "position": {
+      "units": 37093,
+      "lots": 0.37,
+      "unit_label": "units of base currency",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 110.35,
+      "quote_ccy": "CHF",
+      "quote_to_account_rate": 0.9062,
+      "notional_quote": 31937.0
+    },
+    "costs": {
+      "spread_pips": 1.5,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.9,
+      "cost_in_R": 0.064,
+      "breakeven_move_pips": 1.9
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 0.86274,
+      "ema50": 0.86385,
+      "ema200": 0.86449,
+      "adx": 29.7,
+      "rsi": 30.9,
+      "atr": 0.00116
+    },
+    "warnings": [],
+    "note": "pullback to EMA20 in down-trend, bearish close",
+    "strategy_stats": {
+      "trades": 5108,
+      "win_rate": 0.3514095536413469,
+      "expectancy_R": -0.09260356450082764,
+      "median_R": -1.01228445071763,
+      "avg_win_R": 1.5766601073452304,
+      "avg_loss_R": -0.9970189858602223,
+      "payoff_ratio": 1.5813742062142349,
+      "profit_factor": 0.8567964685042414,
+      "total_R": -473.0190074702276,
+      "total_pnl": -47301.900747022766,
+      "return_pct": -473.0190074702277,
+      "max_drawdown_R": 504.2888326348881,
+      "max_drawdown_pct": 504.288832634889,
+      "avg_bars_held": 20.16268598277212,
+      "max_consec_losses": 27,
+      "max_consec_wins": 13,
+      "t_stat": -5.075898833889806,
+      "sharpe_daily": -2.2193894539759387,
+      "trades_per_month": 143.30647004608295,
+      "first_trade": "2024-01-05",
+      "last_trade": "2026-12-25",
+      "this_instrument_trades": 462,
+      "this_instrument_expectancy_R": -0.19392000150145303
+    }
+  },
+  {
+    "instrument": "USDCHF",
+    "strategy": "donchian_breakout",
+    "direction": "short",
+    "timeframe": "1h",
+    "as_of_utc": "2026-12-25 07:00",
+    "last_close": 0.8611,
+    "entry": {
+      "price": 0.8611,
+      "expected_fill": 0.86101,
+      "type": "market"
+    },
+    "stop": {
+      "price": 0.86342,
+      "distance": 0.00241,
+      "distance_pips": 24.1,
+      "unit": "pips",
+      "distance_atr": 2.08,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 0.85859,
+      "2R": 0.85618,
+      "3R": 0.85376
+    },
+    "position": {
+      "units": 45694,
+      "lots": 0.46,
+      "unit_label": "units of base currency",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 110.35,
+      "quote_ccy": "CHF",
+      "quote_to_account_rate": 0.9062,
+      "notional_quote": 39343.0
+    },
+    "costs": {
+      "spread_pips": 1.5,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.9,
+      "cost_in_R": 0.079,
+      "breakeven_move_pips": 1.9
+    },
+    "context": {
+      "trend": "down",
+      "ema20": 0.86274,
+      "ema50": 0.86385,
+      "ema200": 0.86449,
+      "adx": 29.7,
+      "rsi": 30.9,
+      "atr": 0.00116
+    },
+    "warnings": [],
+    "note": "close below 20-bar low, ADX>20",
+    "strategy_stats": {
+      "trades": 4887,
+      "win_rate": 0.3255576018006957,
+      "expectancy_R": -0.09464340661969076,
+      "median_R": -0.5309574170771267,
+      "avg_win_R": 1.2842673363348782,
+      "avg_loss_R": -0.7602523241077732,
+      "payoff_ratio": 1.6892645975690839,
+      "profit_factor": 0.8154186816542514,
+      "total_R": -462.52232815042873,
+      "total_pnl": -46252.23281504288,
+      "return_pct": -462.52232815042885,
+      "max_drawdown_R": 497.95542886841395,
+      "max_drawdown_pct": 497.9554288684123,
+      "avg_bars_held": 13.735215878862288,
+      "max_consec_losses": 31,
+      "max_consec_wins": 11,
+      "t_stat": -5.312498212878668,
+      "sharpe_daily": -2.210488121593466,
+      "trades_per_month": 136.85398344066238,
+      "first_trade": "2024-01-02",
+      "last_trade": "2026-12-25",
+      "this_instrument_trades": 429,
+      "this_instrument_expectancy_R": -0.16286774166781134
+    }
+  },
+  {
+    "instrument": "USDJPY",
+    "strategy": "bb_mean_reversion",
+    "direction": "long",
+    "timeframe": "1h",
+    "as_of_utc": "2026-12-25 08:00",
+    "last_close": 161.8,
+    "entry": {
+      "price": 161.8,
+      "expected_fill": 161.807,
+      "type": "market"
+    },
+    "stop": {
+      "price": 161.664,
+      "distance": 0.143,
+      "distance_pips": 14.3,
+      "unit": "pips",
+      "distance_atr": 1.36,
+      "method": "given"
+    },
+    "targets": {
+      "1R": 161.95,
+      "2R": 162.093,
+      "3R": 162.236,
+      "custom": 161.888,
+      "custom_R": 0.57
+    },
+    "position": {
+      "units": 144241,
+      "lots": 1.44,
+      "unit_label": "units of base currency",
+      "risk_amount": 100.0,
+      "account_ccy": "GBP",
+      "risk_quote_ccy": 20626.9,
+      "quote_ccy": "JPY",
+      "quote_to_account_rate": 0.004848,
+      "notional_quote": 23339200.0
+    },
+    "costs": {
+      "spread_pips": 1.0,
+      "slippage_pips_per_side": 0.2,
+      "round_trip_pips": 1.4,
+      "cost_in_R": 0.098,
+      "breakeven_move_pips": 1.4
+    },
+    "context": {
+      "trend": "up",
+      "ema20": 161.868,
+      "ema50": 161.838,
+      "ema200": 161.66,
+      "adx": 13.1,
+      "rsi": 44.9,
+      "atr": 0.105
+    },
+    "warnings": [],
+    "note": "re-entry above lower band, ADX<20",
+    "strategy_stats": {
+      "trades": 3096,
+      "win_rate": 0.5345607235142119,
+      "expectancy_R": -0.08665215223539939,
+      "median_R": 0.0989208320962442,
+      "avg_win_R": 0.764372098767087,
+      "avg_loss_R": -1.0640602961695527,
+      "payoff_ratio": 0.7183541210199316,
+      "profit_factor": 0.825035440866056,
+      "total_R": -268.2750633207965,
+      "total_pnl": -26827.50633207965,
+      "return_pct": -268.2750633207965,
+      "max_drawdown_R": 272.1784580630909,
+      "max_drawdown_pct": 272.178458063091,
+      "avg_bars_held": 4.2425710594315245,
+      "max_consec_losses": 15,
+      "max_consec_wins": 15,
+      "t_stat": -4.430164751668719,
+      "sharpe_daily": -2.286047234884329,
+      "trades_per_month": 86.93933579335794,
+      "first_trade": "2024-01-05",
+      "last_trade": "2026-12-25",
+      "this_instrument_trades": 278,
+      "this_instrument_expectancy_R": -0.06943743975910785
+    }
+  }
+]

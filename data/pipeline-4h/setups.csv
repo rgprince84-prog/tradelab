@@ -1,0 +1,7 @@
+instrument,tf,strategy,direction,signal_bar_utc,fresh,bars_ago,ref_price,stop,target,stop_pips,atr,entry_type,note
+EURGBP,4h,ema_pullback,short,2026-12-25 08:00,True,0,0.83606,0.83863,0.83092,25.7,0.00112,market,"pullback to EMA20 in down-trend, bearish close"
+USDCHF,4h,donchian_breakout,short,2026-12-25 04:00,True,0,0.8611,0.86514,,40.3,0.00202,market,"close below 20-bar low, ADX>20"
+NAS100,4h,donchian_breakout,long,2026-12-24 12:00,False,1,28059.87,27521.79,,538.1,269.04,market,"close above 20-bar high, ADX>20"
+UK100,4h,donchian_breakout,long,2026-12-24 08:00,False,1,10946.32,10838.37,,108.0,53.98,market,"close above 20-bar high, ADX>20"
+GER40,4h,donchian_breakout,long,2026-12-23 08:00,False,2,26314.42,25955.21,,359.2,179.61,market,"close above 20-bar high, ADX>20"
+SPX500,4h,donchian_breakout,long,2026-12-23 20:00,False,2,7432.9,7334.71,,98.2,49.1,market,"close above 20-bar high, ADX>20"
