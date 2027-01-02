@@ -1,0 +1,12 @@
+{
+ "run_id": "20270102-015712-pipeline-1h",
+ "kind": "pipeline-1h",
+ "stamp": "2027-01-02T01:57:12Z",
+ "files": [
+  "plans.json",
+  "scan.csv",
+  "setups.csv",
+  "summary.md",
+  "warnings.json"
+ ]
+}
